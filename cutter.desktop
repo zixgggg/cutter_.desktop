@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Cutter
+Comment=Reverse Engineering Platform powered by Rizin
+# 這裡請改成你 AppImage 的絕對路徑
+Exec=/home/zixgggg/.Cutter-v2.4.1-Linux-x86_64.AppImage
+# 如果你有下載 Cutter 的圖示，請指向它。如果沒有，可以暫時用一個通用圖示
+#Icon=system-search
+Terminal=false
+Categories=Development;Security;
+Keywords=reverse;engineering;binary;rizin;
